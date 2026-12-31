@@ -1,0 +1,25 @@
+{% extends 'home/base.html' %}
+{% load static %}
+{% block title %}Sahil Sharma | Home{% endblock %}
+{% block content %}
+<section class="home-hero">
+  <div class="hero-photo-wrap reveal"><div class="photo-frame plush"><img src="{% static 'home/images/sahil-photo.webp' %}" alt="Sahil Sharma"></div><span class="photo-code plush">&lt;/&gt;</span></div>
+  <div class="hero-copy reveal">
+    <div class="hello-pill plush">Hello, I'm <span class="wave">👋</span></div>
+    <h1>Sahil Sharma</h1>
+    <div class="role-pill plush"><span class="python-mark">🐍</span> Python &amp; Django Developer</div>
+    <p class="hero-description">I build beautiful and responsive<br class="desktop-break"> web applications.</p>
+    <div class="hero-actions"><a class="pill-button blue" href="{% url 'resume' %}">⬇ Download Resume</a><a class="pill-button light" href="https://github.com/" target="_blank" rel="noreferrer">◉ GitHub</a></div>
+  </div>
+  <div class="tree-scene" aria-hidden="true"><div class="tree-canopy"></div><div class="tree-trunk"></div><div class="hanging-sign plush">Dream · Code · Create<br><span>♡</span></div><div class="lantern">✦</div><div class="laptop plush"><div>&lt;/&gt;</div><span></span></div><div class="plant plush">🌱</div></div>
+  <div class="grass-line"></div>
+  <a class="scroll-cue plush" href="#quick-links"><span>↓</span> Scroll Down</a>
+  <div class="falling-leaf leaf-one">🍃</div><div class="falling-leaf leaf-two">🍃</div><div class="falling-leaf leaf-three">🍃</div><div class="sparkle sparkle-one">✦</div><div class="sparkle sparkle-two">✧</div>
+</section>
+<section class="quick-links" id="quick-links">
+  <a class="quick-card plush" href="{% url 'about' %}"><span class="quick-icon blue-bg">👤</span><span><strong>About Me</strong><small>Know more about me</small></span><b>→</b></a>
+  <a class="quick-card plush" href="{% url 'skills' %}"><span class="quick-icon green-bg">⚙</span><span><strong>My Skills</strong><small>Technologies I use</small></span><b>→</b></a>
+  <a class="quick-card plush" href="{% url 'projects' %}"><span class="quick-icon orange-bg">📁</span><span><strong>My Projects</strong><small>Explore my work</small></span><b>→</b></a>
+  <a class="quick-card plush" href="{% url 'contact' %}"><span class="quick-icon pink-bg">✉</span><span><strong>Contact Me</strong><small>Let's connect</small></span><b>→</b></a>
+</section>
+{% endblock %}
